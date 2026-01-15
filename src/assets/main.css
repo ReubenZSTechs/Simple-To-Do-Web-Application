@@ -1,0 +1,10 @@
+@import './base.css';
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: normal;
+  background-color: var(--color-background);
+}
